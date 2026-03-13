@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    background: #ffc0e0;        /* rose plus clair */
+    color: #ffc0e0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #ffc0e0;         /* assorti au body */
+    color: #ffb6f0;              /* plus clair */
+    padding: 2rem 2rem 1.5rem;
+    text-align: center;
+    border-bottom: 4px solid #ffb6f0;
+    box-shadow: 0 4px 10px rgba(155, 193, 174, 0.2);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: #1e3d2f;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffb6f0;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.7rem 1.8rem;
+    background: #f0f9f0;
+    border-radius: 40px;
+    transition: all 0.3s;
+    display: inline-block;
+    border: 1px solid #ffb6f0;
+}
+
+nav a:hover {
+    background: #ffb6f0;
+    color: white;
+    transform: translateY(-3px);
+}
+
+main {
+    max-width: 700px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+    width: 100%;
+    flex: 1;
+    text-align: center;
+}
+
+section {
+    background: #f0f9f0;
+    padding: 2.5rem;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(155, 193, 174, 0.15);
+    border: 2px solid #ffb6f0;
+    text-align: center;
+}
+
+section h2 {
+    color: #1e3d2f;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px dashed #ffb6f0;
+    padding-bottom: 0.8rem;
+}
+
+section p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #ffb6f0;
+}
+
+section ul {
+    display: inline-block;
+    text-align: left;
+    margin: 1rem auto;
+    padding-left: 1.5rem;
+    color: #ffb6f0;
+}
+
+section li {
+    margin-bottom: 0.5rem;
+}
+
+form {
+    background: #fad6e8;          /* rose très pâle */
+    padding: 2.5rem;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(155, 193, 174, 0.15);
+    border: 2px solid #fad6e8;
+    text-align: center;
+}
+
+fieldset {
+    border: none;
+    text-align: center;
+}
+
+legend {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #fad6e8;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    width: 100%;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px dashed #9bc1ae;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    width: 100%;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #ffffff;               /* blanc */
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 1rem;
+    border: 2px solid #b8d9c6;
+    border-radius: 50px;
+    font-size: 1rem;
+    background: white;
+    margin: 0 auto;
+    display: block;
+    text-align: center;
+}
+
+textarea {
+    border-radius: 25px;
+    resize: vertical;
+    min-height: 100px;
+    text-align: left;
+    padding: 1rem;
+}
+
+.form-group span {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #1e3d2f;
+    text-align: center;
+}
+
+.radio-group {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.radio-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-weight: normal;
+    background: #fefffe;
+    padding: 0.5rem 1.2rem;
+    border-radius: 40px;
+    border: 1px solid #fad6e8;
+}
+
+input[type="radio"], 
+input[type="checkbox"] {
+    accent-color: #fad6e8;
+    width: 1.2rem;
+    height: 1.2rem;
+}
+
+.checkbox-group {
+    display: flex;
+    justify-content: center;
+}
+
+.checkbox-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #fad6e8;
+    padding: 0.5rem 1.5rem;
+    border-radius: 40px;
+    border: 1px solid #fad6e8;
+}
+
+.btn {
+    background: #ffcce6;          /* plus clair */
+    color: #fad6e8;
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+    border: 2px solid #ffcce6;
+    box-shadow: 0 5px 0 #ffb8e0;
+}
+
+.btn:hover {
+    background: #ffb8e0;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 0 #ffb8e0;
+}
+
+.btn:active {
+    transform: translateY(5px);
+    box-shadow: 0 2px 0 #ffb8e0;
+}
+
+.confirmation {
+    text-align: center;
+    background: #ffb8e0;           /* plus clair */
+    padding: 3rem;
+    border-radius: 30px;
+    border: 2px solid #ffb8e0;
+}
+
+.confirmation p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    color: #1e3d2f;
+}
+
+.confirmation .btn {
+    margin-top: 1rem;
+}
+
+footer {
+    background: #ffb8e0;
+    color: #1e3d2f;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+    border-top: 4px solid #ffb8e0;
+    font-weight: 500;
+}
+
+.confirmation-message {
+    background: #ffb8e0;
+    padding: 3rem 2rem;
+    border-radius: 10px;
+    border: 2px solid #ffb8e0;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(155, 193, 174, 0.2);
+}
+
+.confirmation-message h2 {
+    color: #1e3d2f;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.confirmation-message p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #ffb8e0;
+}
+
+.confirmation-message .btn {
+    margin-top: 1.5rem;
+    display: inline-block;
+}
